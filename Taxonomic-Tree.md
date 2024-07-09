@@ -55,13 +55,7 @@
             <details>
               <summary><strong>Species: Necroceras vorax</strong></summary>
               <p><strong>Common Name:</strong> Scavenger Beetle</p>
-              <p><strong>Size:</strong> Approximately 6 feet in length and 3 feet tall at the thorax</p>
-              <p><strong>Habitat:</strong> Dense forest regions of Arathia</p>
-              <p><strong>Behavior:</strong> Scavenging, burrowing, and territorial defense</p>
-              <p><strong>Diet:</strong> Carnivorous, primarily feeding on dead organisms and decomposing material</p>
-              <p><strong>Reproductive Strategy:</strong> Lays eggs in concealed nests, often within decomposing carcasses</p>
-              <p><strong>Defensive Mechanism:</strong> Protective exoskeleton and powerful jaws</p>
-              <p>Learn more about the <a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Taxonomic-Tree" target="_blank">Taxonomic Tree</a>.</p>
+              <p><a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/5.%20Creatures%20and%20NPCs/Creature%20Designs/Forest/Scavenger%20Beetle.txt" target="_blank">Creature Information</a></p>
             </details>
           </details>
         </details>
