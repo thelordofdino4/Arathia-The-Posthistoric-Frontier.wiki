@@ -4,10 +4,25 @@
   <summary><strong>Domain: Eukaryota</strong></summary>
   <details>
     <summary><strong>Kingdom: Animalia</strong></summary>
+     <ul>
+      <li><strong>Diagnostic Feature:</strong> Multicellular, eukaryotic organisms</li>
+      <li><strong>Additional Feature:</strong> Heterotrophic, primarily through ingestion</li>
+     </ul>
     <details>
       <summary><strong>Phylum: Chordata</strong></summary>
+       <ul>
+        <li><strong>Diagnostic Feature:</strong> Possesses a notochord at some stage of development</li>
+        <li><strong>Additional Feature:</strong> Dorsal nerve cord, pharyngeal slits, and post-anal tail</li>
+       </ul>
       <details>
         <summary><strong>Class: Mammalia</strong></summary>
+         <ul>
+          <li><strong>Diagnostic Feature:</strong> Mammary glands, hair or fur, three middle ear bones</li>
+          <li><strong>Additional Feature:</strong> Endothermic (warm-blooded), live births (except monotremes)</li>
+         </ul>
+        <details>
+          <summary><strong>Order:Carnivora</strong></summary>
+
         <details>
           <summary><strong>Order: Primates</strong></summary>
           <details>
@@ -20,6 +35,7 @@
               </details>
             </details>
           </details>
+        </details>
         </details>
       </details>
     </details>
