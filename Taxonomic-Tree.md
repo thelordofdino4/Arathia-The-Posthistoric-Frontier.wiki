@@ -16,7 +16,7 @@
               <summary><strong>Genus: Homo</strong></summary>
               <details>
                 <summary><strong>Species: Homo sapiens</strong></summary>
-                <p>This is the species level of the human taxonomic tree. Learn more about <a href="https://en.wikipedia.org/wiki/Human" target="_blank">Homo sapiens</a>.</p>
+                <p> <a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/2.%20Story%20and%20Setting/Factions%20and%20Cultures/Humans.txt" target="_blank">Cultures</a>.</p>
               </details>
             </details>
           </details>
