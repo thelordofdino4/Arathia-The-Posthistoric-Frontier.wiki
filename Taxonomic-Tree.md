@@ -9,9 +9,9 @@ graph TD
     Aves --> Passeriformes["Order: Passeriformes<br>Diagnostic Feature: Perching birds, anisodactyl feet arrangement<br>Additional Feature: Songbirds with a complex vocal organ"]
     Passeriformes --> Corvidae["Family: Corvidae<br>Diagnostic Feature: Intelligent birds with strong, stout bills<br>Additional Feature: Known for problem-solving abilities and complex social structures"]
     Corvidae --> Corvathus["Genus: Corvathus<br>Diagnostic Feature: Large, intelligent birds with wing hands adapted for manipulation and tool use<br>Additional Feature: Highly adaptable and capable of complex social interactions"]
-    Corvathus --> Corvathus_sapiens["Species: Corvathus sapiens<br>Common Name: Corvath<br>Click For More Information"]
+    Corvathus --> Corvathus_sapiens["Species: Corvathus sapiens<br>Common Name: Corvath<br>https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Monsters-of-Arathia#corvath"]
     
-    Aves --> Mammalia["Class: Mammalia<br>Diagnostic Feature: Mammary glands, hair or fur, three middle ear bones<br>Additional Feature: Endothermic (warm-blooded), live births (except monotremes)"]
+    Chordata --> Mammalia["Class: Mammalia<br>Diagnostic Feature: Mammary glands, hair or fur, three middle ear bones<br>Additional Feature: Endothermic (warm-blooded), live births (except monotremes)"]
     Mammalia --> Carnivora["Order: Carnivora<br>Diagnostic Feature: Specialized teeth and claws for capturing and eating other animals<br>Additional Feature: Predatory behavior, keen sense of smell"]
     Carnivora --> Dracofelidae["Family: Dracofelidae<br>Diagnostic Feature: Wyvern-like wings on the arms, large and powerful build, predatory behavior"]
     Dracofelidae --> Dracofelis["Genus: Dracofelis<br>Diagnostic Feature: Large mammalian wyvern, powerful and aggressive with a muscular build"]
@@ -22,7 +22,6 @@ graph TD
     Hominidae --> Homo["Genus: Homo<br>Diagnostic Feature: Large brain, bipedal locomotion<br>Additional Feature: Advanced tool use, complex language and social structures"]
     Homo --> Homo_sapiens["Species: Homo sapiens<br>Learn more about the Cultures"]
     
-    click Corvathus_sapiens "<summary><strong>Order: Exampleorder</strong></summary>" "Learn more about the Cultures"
     click Homo_sapiens "https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/2.%20Story%20and%20Setting/Factions%20and%20Cultures/Humans.txt" "Learn more about the Cultures"
 ```
 # Arathia Taxonomic Tree
