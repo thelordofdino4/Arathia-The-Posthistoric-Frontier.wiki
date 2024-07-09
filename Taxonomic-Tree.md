@@ -1,11 +1,5 @@
 # Earth Taxonomic Tree
 
-<style>
-  details {
-    margin-left: 20px;
-  }
-</style>
-
 <details>
   <summary><strong>Domain: Eukaryota</strong></summary>
   <details>
@@ -36,32 +30,38 @@
 
 <details>
   <summary><strong>Kingdom: Lithocellata</strong></summary>
-  <p><strong>Diagnostic Feature:</strong> Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)</p>
-  <p><strong>Additional Feature:</strong> Unique genetic structure with three helices and six nucleotides</p>
+  - **Diagnostic Feature:** Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)
+  - **Additional Feature:** Unique genetic structure with three helices and six nucleotides
   <details>
     <summary><strong>Phylum: Decapodiformes</strong></summary>
-    <p><strong>Diagnostic Feature:</strong> Organisms with 10 limbs and a combination of exoskeleton and endoskeleton</p>
-    <p><strong>Additional Feature:</strong> Presence of elytra-like structures protecting membranous wings, unique crystalline eyes, and a distinct jaw structure</p>
+    - **Diagnostic Feature:** Organisms with 10 limbs and a combination of exoskeleton and endoskeleton
+    - **Additional Feature:** Presence of elytra-like structures protecting membranous wings, unique crystalline eyes, and a distinct jaw structure
     <details>
       <summary><strong>Class: Thoracica</strong></summary>
-      <p><strong>Diagnostic Feature:</strong> Creatures with a distinct abdomen and thorax</p>
-      <p><strong>Additional Feature:</strong> Specialized limb structures for diverse ecological roles</p>
+      - **Diagnostic Feature:** Creatures with a distinct abdomen and thorax
+      - **Additional Feature:** Specialized limb structures for diverse ecological roles
       <details>
         <summary><strong>Order: Elytraptera</strong></summary>
-        <p><strong>Diagnostic Feature:</strong> Organisms with protective elytra-like structures covering membranous wings</p>
-        <p><strong>Additional Feature:</strong> Adaptations for both terrestrial and aerial locomotion</p>
+        - **Diagnostic Feature:** Organisms with protective elytra-like structures covering membranous wings
+        - **Additional Feature:** Adaptations for both terrestrial and aerial locomotion
         <details>
           <summary><strong>Family: Scarabemimidae</strong></summary>
-          <p><strong>Diagnostic Feature:</strong> Organisms with a primarily beetle-like body plan, including exoskeleton and elytra-like structures</p>
-          <p><strong>Additional Feature:</strong> Sensory antennae and robust mandibles for feeding and defense</p>
+          - **Diagnostic Feature:** Organisms with a primarily beetle-like body plan, including exoskeleton and elytra-like structures
+          - **Additional Feature:** Sensory antennae and robust mandibles for feeding and defense
           <details>
             <summary><strong>Genus: Necroceras</strong></summary>
-            <p><strong>Diagnostic Feature:</strong> Large scavenger beetles with overlapping, segmented exoskeletons</p>
-            <p><strong>Additional Feature:</strong> Crystalline eyes and specialized mandibles for tearing flesh</p>
+            - **Diagnostic Feature:** Large scavenger beetles with overlapping, segmented exoskeletons
+            - **Additional Feature:** Crystalline eyes and specialized mandibles for tearing flesh
             <details>
               <summary><strong>Species: Necroceras vorax</strong></summary>
-              <p><strong>Common Name:</strong> Scavenger Beetle</p>
-              <p><a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/5.%20Creatures%20and%20NPCs/Creature%20Designs/Forest/Scavenger%20Beetle.txt" target="_blank">Creature Information</a></p>
+              - **Common Name:** Scavenger Beetle
+              - **Size:** Approximately 6 feet in length and 3 feet tall at the thorax
+              - **Habitat:** Dense forest regions of Arathia
+              - **Behavior:** Scavenging, burrowing, and territorial defense
+              - **Diet:** Carnivorous, primarily feeding on dead organisms and decomposing material
+              - **Reproductive Strategy:** Lays eggs in concealed nests, often within decomposing carcasses
+              - **Defensive Mechanism:** Protective exoskeleton and powerful jaws
+              - Learn more about the [Taxonomic Tree](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Taxonomic-Tree).
             </details>
           </details>
         </details>
