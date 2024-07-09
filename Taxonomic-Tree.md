@@ -8,13 +8,13 @@ graph TD
     Aves --> Passeriformes["Order: Passeriformes<br>Diagnostic Feature: Perching birds, anisodactyl feet arrangement<br>Additional Feature: Songbirds with a complex vocal organ"]
     Passeriformes --> Corvidae["Family: Corvidae<br>Diagnostic Feature: Intelligent birds with strong, stout bills<br>Additional Feature: Known for problem-solving abilities and complex social structures"]
     Corvidae --> Corvathus["Genus: Corvathus<br>Diagnostic Feature: Large, intelligent birds with wing hands adapted for manipulation and tool use<br>Additional Feature: Highly adaptable and capable of complex social interactions"]
-    Corvathus --> Corvathus_sapiens["Species: Corvathus sapiens<br>Common Name: Corvath<br>[Monster info](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Monsters-of-Arathia#corvath)"]
+    Corvathus --> Corvathus_sapiens["Species: Corvathus sapiens<br>Common Name: Corvath<br>[Learn More About the Corvath](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Monsters-of-Arathia#corvath)"]
     
     Chordata --> Mammalia["Class: Mammalia<br>Diagnostic Feature: Mammary glands, hair or fur, three middle ear bones<br>Additional Feature: Endothermic (warm-blooded), live births (except monotremes)"]
     Mammalia --> Carnivora["Order: Carnivora<br>Diagnostic Feature: Specialized teeth and claws for capturing and eating other animals<br>Additional Feature: Predatory behavior, keen sense of smell"]
     Carnivora --> Dracofelidae["Family: Dracofelidae<br>Diagnostic Feature: Wyvern-like wings on the arms, large and powerful build, predatory behavior"]
     Dracofelidae --> Dracofelis["Genus: Dracofelis<br>Diagnostic Feature: Large mammalian wyvern, powerful and aggressive with a muscular build"]
-    Dracofelis --> Dracofelis_Sanguiem["Species: Dracofelis Sanguiem<br>Learn more about the Bloodmaw"]
+    Dracofelis --> Dracofelis_Sanguiem["Species: Dracofelis Sanguiem<br>Common Name: Bloodmaw<br>[Learn more about the Bloodmaw](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Monsters-of-Arathia/#bloodmaw)"]
     
     Mammalia --> Primates["Order: Primates<br>Diagnostic Feature: Large brains relative to body size, forward-facing eyes for stereoscopic vision<br>Additional Feature: Highly flexible limbs and digits, social behavior and complex communication"]
     Primates --> Hominidae["Family: Hominidae<br>Diagnostic Feature: Great apes including humans, larger body size, absence of tail<br>Additional Feature: Highly developed brain, complex social behavior and tool use"]
