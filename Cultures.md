@@ -84,6 +84,7 @@ The Arak'rii factions in *Arathia: The Posthistoric Frontier* showcase the adapt
 # Armored Terrath Culture
 <details>
 <summary>Details Of Armored Terrath Culture</summary>
+
 # Defining Characteristics of the Infernoguard
 
 The Infernoguard is the sole faction of the Armored Terrath, a formidable and ancient species native to the volcanic regions of Arathia. The Infernoguard are known for their impressive physical strength, rock-like armor, and the internal heat that powers their bodies. Despite their technological primitiveness, the Infernoguard can be valuable allies to the player, providing unique support during encounters with monsters in their territory.
