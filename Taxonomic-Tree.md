@@ -211,7 +211,7 @@
             </li>
           </ul>
           <details>
-            <summary><strong>Order: Hexatheropoda</strong></summary>
+            <summary><strong>Order: Behiriformes</strong></summary>
             <ul>
               <li><strong>Diagnostic Feature:</strong> Organisms with six limbs, specialized for diverse functions
                 including predation and locomotion</li>
