@@ -19,8 +19,12 @@ graph TD
     Mammalia --> Primates["Order: Primates<br>Diagnostic Feature: Large brains relative to body size, forward-facing eyes for stereoscopic vision<br>Additional Feature: Highly flexible limbs and digits, social behavior and complex communication"]
     Primates --> Hominidae["Family: Hominidae<br>Diagnostic Feature: Great apes including humans, larger body size, absence of tail<br>Additional Feature: Highly developed brain, complex social behavior and tool use"]
     Hominidae --> Homo["Genus: Homo<br>Diagnostic Feature: Large brain, bipedal locomotion<br>Additional Feature: Advanced tool use, complex language and social structures"]
-    Homo --> Homo_sapiens["Species: Homo sapiens<br>Learn more about the Cultures"]
+    Homo --> Homo_sapiens["Species: Homo sapiens<br>[Learn more about the Cultures](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Cultures#humans)"]
 
+    Mammalia --> Artiodactyla["Order: Artiodactyla<br>Diagnostic Feature: Even-toed ungulates with weight distributed equally between the third and fourth toes"]
+   Artiodactyla --> Cervidae["Family: Cervidae<br>Diagnostic Feature: Ruminant mammals with antlers that are shed and regrown annually in most species"]
+    Cervidae --> Velocivenator["Genus: Velocivenator<br> Diagnostic Feature: Adaptations for speed and agility, including long, powerful legs and streamlined bodies<br>Additional Feature:Mottled fur patterns for camouflage in forest environments"]
+    Velocivenator --> Velocivenator_cervus["Species: Velocivenator Cevus<br>Common Name: Velocifawn<br>[Learn more about the Velocifawn](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Monsters-of-Arathia/#velocifawn)"]
 ```
 # Arathia Taxonomic Tree
 
