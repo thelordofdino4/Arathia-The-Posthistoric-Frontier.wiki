@@ -2,44 +2,88 @@
 
 <details><!--Domain: Eukaryota-->
   <summary><strong>Domain: Eukaryota</strong></summary>
-  <details>
+  <details><!--Kingdom:Animalia-->
     <summary><strong>Kingdom: Animalia</strong></summary>
     <ul>
       <li><strong>Diagnostic Feature:</strong> Multicellular, eukaryotic organisms</li>
       <li><strong>Additional Feature:</strong> Heterotrophic, primarily through ingestion</li>
     </ul>
-    <details>
+    <details><!--Phylum: Chordata-->
       <summary><strong>Phylum: Chordata</strong></summary>
       <ul>
         <li><strong>Diagnostic Feature:</strong> Possesses a notochord at some stage of development</li>
         <li><strong>Additional Feature:</strong> Dorsal nerve cord, pharyngeal slits, and post-anal tail</li>
       </ul>
-      <details>
+      <details><!--Class: Aves-->
+        <summary><strong>Class: Aves</strong></summary>
+        <ul>
+          <li><strong>Diagnostic Feature:</strong> Feathers, beak without teeth, and laying hard-shelled eggs</li>
+          <li><strong>Additional Feature:</strong> High metabolic rate, lightweight but strong skeleton</li>
+        </ul>
+        <details><!--Order: Passeriformes-->
+          <summary><strong>Order: Passeriformes</strong></summary>
+          <ul>
+            <li><strong>Diagnostic Feature:</strong> Perching birds, anisodactyl feet arrangement</li>
+            <li><strong>Additional Feature:</strong> Songbirds with a complex vocal organ</li>
+          </ul>
+          <details><!--Family: Corvidae-->
+            <summary><strong>Family: Corvidae</strong></summary>
+            <ul>
+              <li><strong>Diagnostic Feature:</strong> Intelligent birds with strong, stout bills</li>
+              <li><strong>Additional Feature:</strong> Known for problem-solving abilities and complex social structures</li>
+            </ul>
+            <details><!--Genus: Corvathus-->
+              <summary><strong>Genus: Corvathus</strong></summary>
+              <ul>
+                <li><strong>Diagnostic Feature:</strong> Large, intelligent birds with wing hands adapted for manipulation and tool use</li>
+                <li><strong>Additional Feature:</strong> Highly adaptable and capable of complex social interactions</li>
+              </ul>
+              <details><!--Species: Corvathus Sapiens-->
+                <summary><strong>Species: Corvathus sapiens</strong></summary>
+                <ul>
+                  <li><strong>Common Name:</strong> Corvath</li>
+                  <li><strong>Size:</strong> Approximately 5 feet tall</li>
+                  <li><strong>Habitat:</strong> Forest regions</li>
+                  <li><strong>Behavior:</strong> Pathological theft, advanced use of stolen technology, long detailed oral history</li>
+                  <li><strong>Abilities:</strong> Skilled in using traps, status ailments, and buffs during encounters</li>
+                  <p>Learn more about the <a
+                    href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/2.%20Story%20and%20Setting/Factions%20and%20Cultures/Corvath.txt"
+                    target="_blank">Cultures</a>.</p>
+                    <p>Learn more about the <a
+                      href=https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/5.%20Creatures%20and%20NPCs/Creature%20Designs/Forest/Corvath.txt"
+                      target="_blank">Species</a>.</p>
+                </ul>
+              </details>
+            </details>
+          </details>
+        </details>
+      </details>      
+      <details><!--Class Mammalia-->
         <summary><strong>Class: Mammalia</strong></summary>
         <ul>
           <li><strong>Diagnostic Feature:</strong> Mammary glands, hair or fur, three middle ear bones</li>
           <li><strong>Additional Feature:</strong> Endothermic (warm-blooded), live births (except monotremes)</li>
         </ul>
-        <details>
+        <details><!--Order: Carnivora-->
           <summary><strong>Order: Carnivora</strong></summary>
           <ul>
             <li><strong>Diagnostic Feature:</strong> Specialized teeth and claws for capturing and eating other animals
             </li>
             <li><strong>Additional Feature:</strong> Predatory behavior, keen sense of smell</li>
           </ul>
-          <details>
-            <summary><strong>Order: Dracofelidae</summary>
+          <details><!--Family: Dracofelidae-->
+            <summary><strong>Family: Dracofelidae</summary>
             <ul>
               <li><strong>Diagnostic Feature:</strong> Wyvern-like wings on the arms, large and powerful build,
                 predatory behavior</li>
             </ul>
-            <details>
-              <summary><strong>Order: Dracofelis</summary>
+            <details><!--Genus: Dracofelis-->
+              <summary><strong>Genus: Dracofelis</summary>
               <ul>
                 <li><strong>Diagnostic Feature:</strong> Large mammalian wyvern, powerful and aggressive with a muscular
                   build</strong></li>
               </ul>
-              <details>
+              <details><!--Species: Dracofelis Sanguiem-->
                 <summary><strong>Species: Dracofelis Sanguiem</strong></summary>
                 <ul>
                   <p>Learn more about the<a
@@ -50,13 +94,13 @@
             </details>
           </details>
         </details>
-        <details>
+        <details><!--Order: Primates-->
           <summary><strong>Order: Primates</strong></summary>
-          <details>
+          <details><!--Family: Hominidae-->
             <summary><strong>Family: Hominidae</strong></summary>
-            <details>
+            <details><!--Genus: Homo-->
               <summary><strong>Genus: Homo</strong></summary>
-              <details>
+              <details><!--species: Homo sapiens-->
                 <summary><strong>Species: Homo sapiens</strong></summary>
                 <p>Learn more about the <a
                     href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/2.%20Story%20and%20Setting/Factions%20and%20Cultures/Humans.txt"
