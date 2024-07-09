@@ -134,6 +134,60 @@
         </details>
       </details>
     </details>
+    <details>
+        <summary><strong>Phylum: Hexapodiformes</strong></summary>
+        <ul>
+            <li><strong>Diagnostic Feature:</strong> Organisms with six limbs</li>
+            <li><strong>Additional Feature:</strong> Adaptations for varied locomotion and ecological roles</li>
+        </ul>
+        <details>
+            <summary><strong>Class: Dracos</strong></summary>
+            <ul>
+            <li><strong>Diagnostic Feature:</strong> Dragon-like creatures with horn-like antennae used for various biological functions</li>
+            <li><strong>Additional Feature:</strong> Diverse limb structures for flight, climbing, or specialized predation</li>
+            </ul>
+            <details>
+            <summary><strong>Clade: Quadripes</strong></summary>
+            <ul>
+                <li><strong>Diagnostic Feature:</strong> Four limbs used for locomotion and two specialized limbs for additional functions</li>
+                <li><strong>Additional Feature:</strong> Reflective, camouflaging scales and specialized sensory adaptations</li>
+            </ul>
+            <details>
+                <summary><strong>Order: Hexatheropoda</strong></summary>
+                <ul>
+                <li><strong>Diagnostic Feature:</strong> Organisms with six limbs, specialized for diverse functions including predation and locomotion</li>
+                <li><strong>Additional Feature:</strong> Reflective, camouflaging scales and unique sensory adaptations</li>
+                </ul>
+                <details>
+                <summary><strong>Family: Corrosauridae</strong></summary>
+                <ul>
+                    <li><strong>Diagnostic Feature:</strong> Members possess the ability to produce and deploy corrosive substances</li>
+                    <li><strong>Additional Feature:</strong> Specialized horn-like antennae for controlling secretion of corrosive fluids</li>
+                </ul>
+                <details>
+                    <summary><strong>Genus: Corrosaurus</strong></summary>
+                    <ul>
+                    <li><strong>Diagnostic Feature:</strong> Large, predatory creatures with reflective, silver scales and overlapping armor</li>
+                    <li><strong>Additional Feature:</strong> Unique adaptations for ambush and pursuit predation, including corrosive spit and physical attacks</li>
+                    </ul>
+                    <details>
+                    <summary><strong>Species: Corrosaurus venenum</strong></summary>
+                    <ul>
+                        <li><strong>Common Name:</strong> Corroder</li>
+                        <li><strong>Size:</strong> Approximately 8 feet tall and 15 feet in length</li>
+                        <li><strong>Habitat:</strong> Dense forest regions of Arathia</li>
+                        <li><strong>Behavior:</strong> Ambush and pursuit predator, highly territorial</li>
+                        <li><strong>Diet:</strong> Carnivorous, primarily feeding on large herbivores and other forest creatures</li>
+                        <li><strong>Reproductive Strategy:</strong> Lays eggs coated with corrosive substances, guards nests until hatching</li>
+                        <li><strong>Defensive Mechanism:</strong> Corrosive attacks, reflective camouflage, and territorial aggression</li>
+                    </ul>
+                    </details>
+                </details>
+                </details>
+            </details>
+            </details>
+        </details>
+        </details>
   </details>
   <details><!-- Kingdom: Xenophyta -->
     <summary><strong>Kingdom: Xenophyta</strong></summary>
