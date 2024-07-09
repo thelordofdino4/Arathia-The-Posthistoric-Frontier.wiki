@@ -30,38 +30,52 @@
 
 <details>
   <summary><strong>Kingdom: Lithocellata</strong></summary>
-  - **Diagnostic Feature:** Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)
-  - **Additional Feature:** Unique genetic structure with three helices and six nucleotides
-  <details>
+  <ul>
+    <li><strong>Diagnostic Feature:</strong> Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)</li>
+    <li><strong>Additional Feature:</strong> Unique genetic structure with three helices and six nucleotides</li>
+  </ul>
+  <details style="margin-left: 20px;">
     <summary><strong>Phylum: Decapodiformes</strong></summary>
-    - **Diagnostic Feature:** Organisms with 10 limbs and a combination of exoskeleton and endoskeleton
-    - **Additional Feature:** Presence of elytra-like structures protecting membranous wings, unique crystalline eyes, and a distinct jaw structure
-    <details>
+    <ul>
+      <li><strong>Diagnostic Feature:</strong> Organisms with 10 limbs and a combination of exoskeleton and endoskeleton</li>
+      <li><strong>Additional Feature:</strong> Presence of elytra-like structures protecting membranous wings, unique crystalline eyes, and a distinct jaw structure</li>
+    </ul>
+    <details style="margin-left: 40px;">
       <summary><strong>Class: Thoracica</strong></summary>
-      - **Diagnostic Feature:** Creatures with a distinct abdomen and thorax
-      - **Additional Feature:** Specialized limb structures for diverse ecological roles
-      <details>
+      <ul>
+        <li><strong>Diagnostic Feature:</strong> Creatures with a distinct abdomen and thorax</li>
+        <li><strong>Additional Feature:</strong> Specialized limb structures for diverse ecological roles</li>
+      </ul>
+      <details style="margin-left: 60px;">
         <summary><strong>Order: Elytraptera</strong></summary>
-        - **Diagnostic Feature:** Organisms with protective elytra-like structures covering membranous wings
-        - **Additional Feature:** Adaptations for both terrestrial and aerial locomotion
-        <details>
+        <ul>
+          <li><strong>Diagnostic Feature:</strong> Organisms with protective elytra-like structures covering membranous wings</li>
+          <li><strong>Additional Feature:</strong> Adaptations for both terrestrial and aerial locomotion</li>
+        </ul>
+        <details style="margin-left: 80px;">
           <summary><strong>Family: Scarabemimidae</strong></summary>
-          - **Diagnostic Feature:** Organisms with a primarily beetle-like body plan, including exoskeleton and elytra-like structures
-          - **Additional Feature:** Sensory antennae and robust mandibles for feeding and defense
-          <details>
+          <ul>
+            <li><strong>Diagnostic Feature:</strong> Organisms with a primarily beetle-like body plan, including exoskeleton and elytra-like structures</li>
+            <li><strong>Additional Feature:</strong> Sensory antennae and robust mandibles for feeding and defense</li>
+          </ul>
+          <details style="margin-left: 100px;">
             <summary><strong>Genus: Necroceras</strong></summary>
-            - **Diagnostic Feature:** Large scavenger beetles with overlapping, segmented exoskeletons
-            - **Additional Feature:** Crystalline eyes and specialized mandibles for tearing flesh
-            <details>
+            <ul>
+              <li><strong>Diagnostic Feature:</strong> Large scavenger beetles with overlapping, segmented exoskeletons</li>
+              <li><strong>Additional Feature:</strong> Crystalline eyes and specialized mandibles for tearing flesh</li>
+            </ul>
+            <details style="margin-left: 120px;">
               <summary><strong>Species: Necroceras vorax</strong></summary>
-              - **Common Name:** Scavenger Beetle
-              - **Size:** Approximately 6 feet in length and 3 feet tall at the thorax
-              - **Habitat:** Dense forest regions of Arathia
-              - **Behavior:** Scavenging, burrowing, and territorial defense
-              - **Diet:** Carnivorous, primarily feeding on dead organisms and decomposing material
-              - **Reproductive Strategy:** Lays eggs in concealed nests, often within decomposing carcasses
-              - **Defensive Mechanism:** Protective exoskeleton and powerful jaws
-              - Learn more about the [Taxonomic Tree](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Taxonomic-Tree).
+              <ul>
+                <li><strong>Common Name:</strong> Scavenger Beetle</li>
+                <li><strong>Size:</strong> Approximately 6 feet in length and 3 feet tall at the thorax</li>
+                <li><strong>Habitat:</strong> Dense forest regions of Arathia</li>
+                <li><strong>Behavior:</strong> Scavenging, burrowing, and territorial defense</li>
+                <li><strong>Diet:</strong> Carnivorous, primarily feeding on dead organisms and decomposing material</li>
+                <li><strong>Reproductive Strategy:</strong> Lays eggs in concealed nests, often within decomposing carcasses</li>
+                <li><strong>Defensive Mechanism:</strong> Protective exoskeleton and powerful jaws</li>
+                <li>Learn more about the <a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Taxonomic-Tree" target="_blank">Taxonomic Tree</a>.</li>
+              </ul>
             </details>
           </details>
         </details>
