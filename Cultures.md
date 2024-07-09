@@ -49,8 +49,9 @@ The Infernoguard faction of the Armored Terrath in *Arathia: The Posthistoric Fr
 # Corvath Culture
 
 <details>
-<summary>Details of Corvath Culture</>
-#Faction: The Skyshadow Clan
+<summary>Details of Corvath Culture</summary>
+
+# Faction: The Skyshadow Clan
 
 ## Detailed Description of the Skyshadow Clan
 
