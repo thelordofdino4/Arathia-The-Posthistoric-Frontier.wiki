@@ -1,5 +1,9 @@
 # Earth Taxonomic Tree
-
+<style>
+  details {
+    margin-left: 20px;
+  }
+</style>
 <details>
   <summary><strong>Domain: Eukaryota</strong></summary>
   <details>
