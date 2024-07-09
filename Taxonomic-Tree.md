@@ -1,4 +1,4 @@
-# Human Taxonomic Tree
+# Earth Taxonomic Tree
 
 <details>
   <summary><strong>Domain: Eukaryota</strong></summary>
