@@ -25,6 +25,7 @@
     </details>
   </details>
 </details>
+
 # Arathia Taxonomic Tree
 
 <details>
