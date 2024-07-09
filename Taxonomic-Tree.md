@@ -73,13 +73,13 @@
 </details>
 
 # Arathia Taxonomic Tree
-<details>
+<details><!-- Domain: Lithocellatae -->
   <summary><strong>Domain: Lithocellatae</strong></summary>
   <ul>
     <li><strong>Diagnostic Feature:</strong> Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)</li>
     <li><strong>Additional Feature:</strong> Unique genetic structure with three helices and six nucleotides</li>
   </ul>
-  <details>
+  <details><!-- Kingdom: Lithocellata -->
     <summary><strong>Kingdom: Lithocellata</strong></summary>
     <ul>
       <li><strong>Diagnostic Feature:</strong> Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)</li>
@@ -126,7 +126,7 @@
                   <li><strong>Diet:</strong> Carnivorous, primarily feeding on dead organisms and decomposing material</li>
                   <li><strong>Reproductive Strategy:</strong> Lays eggs in concealed nests, often within decomposing carcasses</li>
                   <li><strong>Defensive Mechanism:</strong> Protective exoskeleton and powerful jaws</li>
-                  <li>Learn more about the <a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Taxonomic-Tree" target="_blank">Taxonomic Tree</a>.</li>
+                  <li>Learn more about the <a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/5.%20Creatures%20and%20NPCs/Creature%20Designs/Forest/Scavenger%20Beetle.txt" target="_blank">Scavenger Beetle</a>.</li>
                 </ul>
               </details>
             </details>
@@ -135,7 +135,7 @@
       </details>
     </details>
   </details>
-  <details>
+  <details><!-- Kingdom: Xenophyta -->
     <summary><strong>Kingdom: Xenophyta</strong></summary>
     <ul>
       <li><strong>Diagnostic Feature:</strong> Organisms with voltaic organelles in the cell wall</li>
@@ -190,7 +190,7 @@
     </details>
   </details>
 </details>
-<details>
+<details><!--Domain: Protothermae-->
   <summary><strong>Domain: Protothermae</strong></summary>
   <ul>
     <li><strong>Diagnostic Feature:</strong> Organisms lacking Adaptive Nucleic Acid (ANA)</li>
