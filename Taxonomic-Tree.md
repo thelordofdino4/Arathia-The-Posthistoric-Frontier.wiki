@@ -49,9 +49,7 @@
                   <p>Learn more about the <a
                     href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/2.%20Story%20and%20Setting/Factions%20and%20Cultures/Corvath.txt"
                     target="_blank">Cultures</a>.</p>
-                    <p>Learn more about the <a
-                      href=https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/5.%20Creatures%20and%20NPCs/Creature%20Designs/Forest/Corvath.txt"
-                      target="_blank">Species</a>.</p>
+                    <p>Learn more about the <a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/blob/main/Game%20Design%20Documentation/5.%20Creatures%20and%20NPCs/Creature%20Designs/Forest/Corvath.txt" target="_blank">Species</a>.</p>
                 </ul>
               </details>
             </details>
