@@ -5,4 +5,4 @@ Here you can find information easily about the project. This will link to detail
 ***
 World Primer<br>
 <a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Taxonomic-Tree" target="_blank">Taxonomic Tree</a><br>
-Sentient Species<br>
+<a href="https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Cultures" target="_blank">Cultures</a><br>
