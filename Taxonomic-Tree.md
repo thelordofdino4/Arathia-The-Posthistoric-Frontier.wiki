@@ -25,6 +25,14 @@ graph TD
    Artiodactyla --> Cervidae["Family: Cervidae<br>Diagnostic Feature: Ruminant mammals with antlers that are shed and regrown annually in most species"]
     Cervidae --> Velocivenator["Genus: Velocivenator<br> Diagnostic Feature: Adaptations for speed and agility, including long, powerful legs and streamlined bodies<br>Additional Feature:Mottled fur patterns for camouflage in forest environments"]
     Velocivenator --> Velocivenator_cervus["Species: Velocivenator Cevus<br>Common Name: Velocifawn<br>[Learn more about the Velocifawn](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Monsters-of-Arathia/#velocifawn)"]
+
+Aves --> Theropodiformes["Order:Theropodiformes<br>Diagnostic Feature: Bipedal carnivores with adaptations for predatory behavior"]
+Theropodiformes --> Raptoridae["Family: Raptoridae<br>Agile, fast-moving predators with specialized hunting adaptations"]
+Raptoridae --> Brambleurus["Genus: Brambleurus<br>Diagnostic Feature: Highly developed camouflage and powerful physical adaptations
+<br>Additional Feature: Mix of feathers and scales for insulation and protection"]
+Brambleurus --> Brambleurus_ferox["Species:Brambleurus ferox<br>Common Name: Rubus<br>[Learn More about the Rubus](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Monsters-of-Arathia#rubus)"]
+
+
 ```
 # Arathia Taxonomic Tree
 
