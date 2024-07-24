@@ -38,6 +38,10 @@ Brambleurus --> Brambleurus_ferox["Species:Brambleurus ferox<br>Common Name: Rub
 
 ```mermaid
 graph TD
+    Voltaplantae["Domain: Voltaplantae"] --> Example1
+
+    Atherobacteria["Domain: Atherobacteria"] --> Example2
+
     Lithocellatae["Domain: Lithocellatae<br>Diagnostic Feature: Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)<br>Additional Feature: Unique genetic structure with three helices and six nucleotides"] --> Lithocellata["Kingdom: Lithocellata<br>Diagnostic Feature: Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)<br>Additional Feature: Unique genetic structure with three helices and six nucleotides<br>Additional Diagnostic Feature: Four nuclei for genetic repair"]
     Lithocellata --> Decapodiformes["Phylum: Decapodiformes<br>Diagnostic Feature: Organisms with 10 limbs and a combination of exoskeleton and endoskeleton<br>Additional Feature: Presence of elytra-like structures protecting membranous wings, unique crystalline eyes, and a distinct jaw structure"]
     Decapodiformes --> Thoracica["Class: Thoracica<br>Diagnostic Feature: Creatures with a distinct abdomen and thorax<br>Additional Feature: Specialized limb structures for diverse ecological roles"]
