@@ -38,8 +38,6 @@ Brambleurus --> Brambleurus_ferox["Species:Brambleurus ferox<br>Common Name: Rub
 
 ```mermaid
 graph TD
-    Voltaplantae["Domain: Voltaplantae"] --> Example1
-
     Atherobacteria["Domain: Atherobacteria"] --> Example2
 
     Lithocellatae["Domain: Lithocellatae<br>Diagnostic Feature: Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)<br>Additional Feature: Unique genetic structure with three helices and six nucleotides"] --> Lithocellata["Kingdom: Lithocellata<br>Diagnostic Feature: Organisms with mineralized cell walls and Adaptive Nucleic Acid (ANA)<br>Additional Feature: Unique genetic structure with three helices and six nucleotides<br>Additional Diagnostic Feature: Four nuclei for genetic repair"]
@@ -61,4 +59,12 @@ graph TD
     Behiriformes --> Flashornidae["Family: Flashornidae<br>Diagnostic Feature: Six-limbed creatures with specialized horns for defensive mechanisms"]
     Flashornidae --> Flashornus["Genus: Flashornus<br>Diagnostic Feature: Terrestrial creatures with smooth integument and tiny tuberculate scales, capable of producing volatile gas for defensive purposes"]
    Flashornus --> Flashornus_minor["Species: Flashornus minor<br>Common Names: Flashorn and Flashicorn<br>[Learn More about the Flashicorn and Flashhorn](https://github.com/thelordofdino4/Arathia-The-Posthistoric-Frontier/wiki/Monsters-of-Arathia#flashhorn-female-and-flashicorn-male)"]
-    
+
+   Lithocellatae --> Voltaplantae["Kingdom: Voltaplantae<br>Diagnostic Feature: Mineralized cell walls with voltaic organelles for light absorption"]
+   Voltaplantae --> Florata["Phylum: Florata<br>Diagnostic Feature: Photosynthetic organisms with specialized chloroplast structures<br>Additional Feature: Diverse adaptations for nutrient acquisition and interaction"]
+   Florata --> Mobiliflora["Class: Mobiliflora<br>Diagnostic Feature: Mobile plant organisms with specialized movement structures"]
+   Mobiliflora --> Leviflora ["Order: Leviflora<br>Diagnostic Feature: Floating or levitating plants for mobility"]
+   Leviflora --> Photosyphidae["Family: Photosyphidae<br>Diagnostic Feature: Organisms with glowing cores and retractable tendrils<br>Additional Feature: Adaptations for ambush and rapid movement"]
+   Photosyphidae --> Photosypher["Genus: Photosypher<br>Diagnostic Feature: Mobile, bioluminescent plants with flexible tendrils"]
+   Photosypher --> photosypher_luminae ["Species: Photosypher luminae
+Common Name: Photosypher"]
