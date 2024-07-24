@@ -425,6 +425,7 @@ Behavior: Aggressive, capable of producing powerful flash to disorient and defen
 # Photosypher
 <details>
 <summary><strong>Photosypher Information</strong></summary>
+
 **Appearance:**
 - **Bioluminescent Core:** At its center, the Photosypher features a glowing, bioluminescent core that emits a soft, pulsing light. This core is the primary energy source for its movements and defensive abilities.
 - **Photosynthetic Blades:** Surrounding the core are long, flat blades covered in chloroplasts, allowing the Photosypher to absorb sunlight and perform photosynthesis. These blades are iridescent and have a greenish-blue hue.
