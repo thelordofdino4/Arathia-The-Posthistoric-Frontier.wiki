@@ -63,8 +63,8 @@ graph TD
    Lithocellatae --> Voltaplantae["Kingdom: Voltaplantae<br>Diagnostic Feature: Mineralized cell walls with voltaic organelles for light absorption"]
    Voltaplantae --> Florata["Phylum: Florata<br>Diagnostic Feature: Photosynthetic organisms with specialized chloroplast structures<br>Additional Feature: Diverse adaptations for nutrient acquisition and interaction"]
    Florata --> Mobiliflora["Class: Mobiliflora<br>Diagnostic Feature: Mobile plant organisms with specialized movement structures"]
-   Mobiliflora --> Leviflora ["Order: Leviflora<br>Diagnostic Feature: Floating or levitating plants for mobility"]
+   Mobiliflora --> Leviflora["Order: Leviflora<br>Diagnostic Feature: Floating or levitating plants for mobility"]
    Leviflora --> Photosyphidae["Family: Photosyphidae<br>Diagnostic Feature: Organisms with glowing cores and retractable tendrils<br>Additional Feature: Adaptations for ambush and rapid movement"]
    Photosyphidae --> Photosypher["Genus: Photosypher<br>Diagnostic Feature: Mobile, bioluminescent plants with flexible tendrils"]
-   Photosypher --> photosypher_luminae ["Species: Photosypher luminae
+   Photosypher --> photosypher_luminae["Species: Photosypher luminae
 Common Name: Photosypher"]
